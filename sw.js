@@ -1,6 +1,6 @@
 'use strict';
-const cacheName='gs-shell-pages-b905d5a5ab009fcc89';
-const paths=['/','/paper.css','/entry.js','/manifest.webmanifest','/apple-180.png','/icon-192.png','/icon-512.png','/maskable-512.png'];
+const cacheName='gs-shell-pages-646dd71493d5';
+const paths=['/','/paper.css','/entry-646dd71493d5.js','/manifest.webmanifest','/apple-180.png','/icon-192.png','/icon-512.png','/maskable-512.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{
  const box=await caches.open(cacheName);
  await box.addAll(paths.map(p=>new Request(p,{cache:'reload'})));
